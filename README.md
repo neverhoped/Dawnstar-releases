@@ -1,6 +1,6 @@
 <div align="center">
 
-# MonkeyAimers test
+# MonkeyAimers
 
 **Aim training, but you're not alone.**
 
