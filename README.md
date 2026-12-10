@@ -1,23 +1,26 @@
 <div align="center">
 
-# MonkeyAimers
+<img src="assets/dawnstar-mark.png" width="120" alt="Dawnstar">
+
+# Dawnstar
 
 **Aim training, but you're not alone.**
 
-Fast gridshot-style target gameplay, played head-to-head.
+Fast, reactive target gameplay, played head-to-head.
 
 <br>
 
-![Status](https://img.shields.io/badge/status-early%20development-orange?style=flat-square)
-![Modes](https://img.shields.io/badge/modes-1v1%20%7C%202v2%20%7C%20party-blue?style=flat-square)
-![Ranked](https://img.shields.io/badge/ranked-yes-brightgreen?style=flat-square)
+![Status](https://img.shields.io/badge/status-early%20access-8fd6f5?style=flat-square)
+![Modes](https://img.shields.io/badge/modes-1v1%20%7C%202v2%20%7C%20party-8fd6f5?style=flat-square)
+![Ranked](https://img.shields.io/badge/ranked-yes-8fd6f5?style=flat-square)
+![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-8fd6f5?style=flat-square)
 
 <br>
 
 [About](#about) &nbsp;|&nbsp;
 [Features](#features) &nbsp;|&nbsp;
 [Install](#install) &nbsp;|&nbsp;
-[Contributing](#contributing)
+[Feedback](#feedback)
 
 </div>
 
@@ -25,7 +28,7 @@ Fast gridshot-style target gameplay, played head-to-head.
 
 ## About
 
-Gridshot 1v1 takes the fast, reactive target gameplay of aim trainers and makes it competitive. Face another player on the same target field, climb the ranked ladder, and see who really has the better aim.
+Dawnstar takes the fast, reactive target gameplay of aim trainers and makes it competitive. Face another player on the same target field, climb the ranked ladder, and see who really has the better aim.
 
 ---
 
@@ -33,33 +36,39 @@ Gridshot 1v1 takes the fast, reactive target gameplay of aim trainers and makes 
 
 ### Competitive
 
-- **Ranked 1v1 and 2v2** with skill-based matchmaking
-- **Rank icons** that show where you stand at a glance
+- **Ranked 1v1 and 2v2** with skill-based matchmaking and a scenario vote before each match
+- **Ranks from Bronze to Champion**, shown next to every name
 - **Party mode** to queue and play with friends
 
 ### Game modes
 
-- **Tug-of-war:** every target you hit pushes a bar toward your opponent's side. Push it all the way to win. Comebacks and momentum swings happen naturally.
-- **Daily seed challenge:** everyone gets the same layout each day, with a global leaderboard. One run to beat your friends and the world.
+- **Tug-of-war:** every target you hit pushes a bar toward your opponent's side. Push it all the way to win.
+- **Daily seed challenge:** everyone gets the same layout each day, with a global leaderboard.
+- **Benchmarks:** eight scenarios across Snap, Precision and Control, with benchmark ranks and leaderboards.
 
 ### Customization
 
 - **Shareable crosshair codes:** copy a code, send it to a friend, and they have your exact crosshair
-- **Custom hit sounds**, saved locally so they load instantly every time
-- **Refined, clean UI** built for focus
+- **Custom hit sounds**, ball looks, hit effects and an open sky
+- **Sens, cm/360 and FOV per scenario**
+- **Performance mode** for strong PCs
 
 ---
 
 ## Install
 
-> Releases are not available yet.
+1. Download **Dawnstar.exe** from the [latest release](../../releases/latest)
+2. Run it. There is no installer: it's a single file, so keep it somewhere you like, such as a games folder
+3. Pick a name and play
 
-1. Download the latest build from the [Releases](../../releases) page
-2. Run the installer or extract the archive
-3. Launch the game and sign in
+Windows may show a SmartScreen warning the first time, because the game is new. Choose **More info**, then **Run anyway**.
+
+The game updates itself: when a new version is out, it offers the update on start and shows the download progress.
+
+Already have MonkeyAim? It updates to Dawnstar by itself, and your account, scores and settings stay.
 
 ---
 
-## Contributing
+## Feedback
 
-Contributions and ideas are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md), then open a pull request.
+Found a bug or have an idea? [Open an issue](../../issues).
