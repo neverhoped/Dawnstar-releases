@@ -39,6 +39,7 @@ Dawnstar takes the fast, reactive target gameplay of aim trainers and makes it c
 - **Ranked 1v1 and 2v2** with skill-based matchmaking and a scenario vote before each match
 - **Ranks from Bronze to Champion**, shown next to every name
 - **Party mode** to queue and play with friends
+- **Player cards:** click any name to see their picture, rank, ELO and best leaderboard places. Ranked matches open with both cards face to face
 
 ### Game modes
 
@@ -49,8 +50,9 @@ Dawnstar takes the fast, reactive target gameplay of aim trainers and makes it c
 ### Customization
 
 - **Shareable crosshair codes:** copy a code, send it to a friend, and they have your exact crosshair
+- **Copy a player's look** from their card: crosshair, colours, ball look, hit effect and sky, with one-click undo
 - **Custom hit sounds**, ball looks, hit effects and an open sky
-- **Sens, cm/360 and FOV per scenario**
+- **Sens, cm/360 and FOV per scenario**, all in one list, or one value everywhere
 - **Performance mode** for strong PCs
 
 ---
