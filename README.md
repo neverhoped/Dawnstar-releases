@@ -40,6 +40,7 @@ Dawnstar takes the fast, reactive target gameplay of aim trainers and makes it c
 - **Ranks from Bronze to Champion**, shown next to every name
 - **Party mode** to queue and play with friends
 - **Player cards:** click any name to see their picture, rank, ELO and best leaderboard places. Ranked matches open with both cards face to face
+- **Crates and keys:** earn a key every 3 ranked games and every daily challenge, then open the Series 1 crate for avatar borders, card banners, hit effects and target finishes
 
 ### Game modes
 
