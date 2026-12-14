@@ -1,1 +1,172 @@
-test
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dawnstar</title>
+<meta name="description" content="Dawnstar: aim training, but you're not alone. Ranked 1v1 and 2v2, daily challenges, leaderboards and crates.">
+<meta name="theme-color" content="#05070a">
+<meta property="og:title" content="Dawnstar">
+<meta property="og:description" content="Aim training, but you're not alone.">
+<meta property="og:image" content="assets/icon-180.png">
+<link rel="icon" type="image/png" sizes="64x64" href="assets/icon-64.png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="preload" as="image" href="assets/logo.webp" type="image/webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <img id="navlogo" src="assets/icon-180.png" alt="Dawnstar, back to top">
+  <span id="navname">DAWNSTAR</span>
+  <div class="links">
+    <a href="#scenarios">Scenarios</a>
+    <a href="#ranks">Ranks</a>
+    <a href="#locker">Locker</a>
+    <a href="#download" class="cta">Download</a>
+  </div>
+</nav>
+
+<div id="layer" aria-hidden="true">
+  <div id="star">
+    <div id="glow" class="fx"><i></i></div>
+    <div id="ringCut" class="fx ring"></div>
+    <div id="ringFull" class="fx ring"></div>
+    <!-- crystals are inserted here -->
+    <div id="flash" class="fx"></div>
+  </div>
+  <div id="hit" role="button" tabindex="0" aria-label="Enter"></div>
+</div>
+
+<div id="page">
+  <section id="hero">
+    <div id="title">
+      <h1>DAWNSTAR</h1>
+      <p>Aim training, but you're not alone.</p>
+    </div>
+    <button id="hint" type="button">SCROLL</button>
+  </section>
+
+  <section class="block" id="scenarios">
+    <div class="wrap">
+      <p class="eyebrow reveal">Casual</p>
+      <h2 class="reveal">Six scenarios.<br>A leaderboard for each.</h2>
+      <p class="lead reveal">Pick a scenario, set your Valorant sensitivity and go. Every score lands on a global and a friends board, saved with the sens it was set with.</p>
+      <figure class="shot scen-shot reveal">
+        <picture>
+          <source media="(max-width: 640px)" srcset="assets/shots/casual-board.png" width="518" height="560">
+          <img src="assets/shots/casual.png" width="1600" height="839" loading="lazy" alt="The Casual screen: scenario list, Tile Frenzy settings and its leaderboard">
+        </picture>
+      </figure>
+      <ul class="scen-list reveal">
+        <li><b>Tile Frenzy</b><span>Targets pop up on a grid. Clear them as fast as you can. 3x3, 4x4 or 5x5.</span></li>
+        <li><b>1w4ts</b><span>Tiny targets across a wide wall. Precision beats speed here.</span></li>
+        <li><b>Smoothbot</b><span>Keep the crosshair on the moving orb. Hold to track, or let it run on its own.</span></li>
+        <li><b>ww5t</b><span>Five small dots spread wide at mixed depths. Big flicks and clean click timing.</span></li>
+        <li><b>Microshot</b><span>Four tiny dots packed into a small, distant area. Fast micro-adjustments.</span></li>
+        <li><b>1w5ts</b><span>Five dots in a room, near and far. Same size, so the far ones look tiny.</span></li>
+        <li><b>Sens lab<span class="tag">UNRANKED</span></b><span>Tries five sensitivities around yours in about two minutes. You choose whether to apply the result.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block" id="together">
+    <div class="wrap">
+      <p class="eyebrow reveal">Compete</p>
+      <h2 class="reveal">Better with someone to beat.</h2>
+      <div class="cards">
+        <div class="card reveal"><span class="k">RANKED</span><h3>1v1 and 2v2</h3><p>Same targets, higher score wins. Skill-based matchmaking and a rank to climb.</p></div>
+        <div class="card reveal"><span class="k">FRIENDS</span><h3>Party and duels</h3><p>Open a room and play with friends, or go tug-of-war: every hit pushes the bar to their side.</p></div>
+        <div class="card reveal"><span class="k">DAILY</span><h3>Daily challenge</h3><p>Everyone gets the same layout each day, on one global board. One run to beat the world.</p></div>
+        <div class="card reveal"><span class="k">BENCHMARKS</span><h3>Benchmarks</h3><p>Scenarios by category and difficulty, scored against fixed thresholds, with a rank of their own.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="ranks">
+    <div class="wrap">
+      <p class="eyebrow reveal">Ranked</p>
+      <h2 class="reveal">Bronze to Champion.</h2>
+      <p class="lead reveal">Five placement games, then three divisions per tier. Every rank-up gets its own animation.</p>
+      <div class="ranks reveal" id="rankRow">
+        <button class="rank" type="button" data-rank="bronze_3"><span class="art"><img src="assets/ranks/bronze_3.png" width="320" height="320" alt=""><canvas></canvas></span><span class="name">Bronze</span></button>
+        <button class="rank" type="button" data-rank="silver_3"><span class="art"><img src="assets/ranks/silver_3.png" width="320" height="320" alt=""><canvas></canvas></span><span class="name">Silver</span></button>
+        <button class="rank" type="button" data-rank="gold_3"><span class="art"><img src="assets/ranks/gold_3.png" width="320" height="320" alt=""><canvas></canvas></span><span class="name">Gold</span></button>
+        <button class="rank" type="button" data-rank="platinum_3"><span class="art"><img src="assets/ranks/platinum_3.png" width="320" height="320" alt=""><canvas></canvas></span><span class="name">Platinum</span></button>
+        <button class="rank" type="button" data-rank="diamond_3"><span class="art"><img src="assets/ranks/diamond_3.png" width="320" height="320" alt=""><canvas></canvas></span><span class="name">Diamond</span></button>
+        <button class="rank" type="button" data-rank="champion"><span class="art"><img src="assets/ranks/champion.png" width="320" height="320" alt=""><canvas></canvas></span><span class="name">Champion</span></button>
+      </div>
+      <p class="ranks-note reveal">Hover or tap a rank to play its rank-up</p>
+    </div>
+  </section>
+
+  <section class="block" id="locker">
+    <div class="wrap split">
+      <div>
+        <p class="eyebrow reveal">Locker</p>
+        <h2 class="reveal">Play. Earn keys.<br>Open crates.</h2>
+        <p class="lead reveal">Borders, banners, hit effects and target finishes, from common to legendary. Other players see your border and banner.</p>
+        <ul class="facts reveal">
+          <li><b>Earn keys:</b> one every 3 ranked games, one per daily challenge, one for a new benchmark best</li>
+          <li><b>Or skip the luck:</b> buy the exact item you want with dust</li>
+        </ul>
+      </div>
+      <figure class="shot reveal">
+        <img src="assets/shots/locker.png" width="1600" height="839" loading="lazy" alt="The Locker: a Dawnstar crate, owned items and items to unlock">
+      </figure>
+    </div>
+  </section>
+
+  <section class="block" id="yours">
+    <div class="wrap">
+      <p class="eyebrow reveal">Settings</p>
+      <h2 class="reveal">Make it yours.</h2>
+      <div class="pair">
+        <figure class="reveal">
+          <div class="shot"><img src="assets/shots/crosshair.png" width="1600" height="839" loading="lazy" alt="Crosshair settings with a live preview"></div>
+          <figcaption><b>Crosshair.</b> Nine styles, a custom one or your own image. Copy a code and a friend has your exact crosshair.</figcaption>
+        </figure>
+        <figure class="reveal">
+          <div class="shot"><img src="assets/shots/visuals.png" width="1600" height="839" loading="lazy" alt="Visual settings with a live preview"></div>
+          <figcaption><b>Visuals.</b> Target, crosshair and background colors, surfaces, hit effects and ball looks.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="aim">
+    <div class="wrap">
+      <p class="eyebrow reveal">Under the hood</p>
+      <h2 class="reveal">Built for aim.</h2>
+      <div class="specs reveal">
+        <div><b>Raw input</b><span>Reads your mouse directly, like Valorant. Windows pointer settings don't touch your sens.</span></div>
+        <div><b>8000 Hz ready</b><span>All mouse reports are read in one batch per frame, so fast mice don't cost FPS.</span></div>
+        <div><b>Unlimited FPS</b><span>Or cap it at 144, 240, 360 or 500. There's an Eco mode too.</span></div>
+        <div><b>Your Valorant sens</b><span>Set it once and see your cm/360 at your DPI, everywhere.</span></div>
+        <div><b>Per-scenario setup</b><span>Every scenario keeps its own sens and FOV, or use one for all.</span></div>
+        <div><b>Your sounds</b><span>Pick hit and miss sounds, or import your own.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="download">
+    <div class="wrap">
+      <img class="mark reveal" src="assets/icon-180.png" width="180" height="180" alt="">
+      <h2 class="reveal">Ready when you are.</h2>
+      <p class="lead reveal">For Windows. Download, sign in, queue up.</p>
+      <div class="buttons reveal">
+        <a class="btn primary" href="https://github.com/neverhoped/Dawnstar-releases/releases/latest">Download for Windows</a>
+        <a class="btn ghost" href="https://github.com/neverhoped/Dawnstar-releases/releases">All releases</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span>Dawnstar</span>
+    <span>Fonts: Geist and Geist Mono, <a href="assets/fonts/OFL.txt">SIL Open Font License</a></span>
+  </footer>
+</div>
+
+<script src="assets/crystals.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
