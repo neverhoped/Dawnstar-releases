@@ -17,6 +17,7 @@ Fast, reactive target gameplay, played head-to-head.
 
 <br>
 
+**[Website](https://neverhoped.github.io/Dawnstar-releases/)** &nbsp;|&nbsp;
 [About](#about) &nbsp;|&nbsp;
 [Features](#features) &nbsp;|&nbsp;
 [Install](#install) &nbsp;|&nbsp;
