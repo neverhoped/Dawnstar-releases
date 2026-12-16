@@ -61,7 +61,7 @@ Dawnstar takes the fast, reactive target gameplay of aim trainers and makes it c
 
 ## Install
 
-1. Download **Dawnstar.exe** from the [latest release](../../releases/latest)
+1. Download **Dawnstar** from the [latest release](../../releases/latest)
 2. Run it. There is no installer: it's a single file, so keep it somewhere you like, such as a games folder
 3. Pick a name and play
 
