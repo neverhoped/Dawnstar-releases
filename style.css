@@ -46,15 +46,18 @@ nav .links a.cta:hover { background: #fff; }
 .shard, .fx { position: absolute; left: 0; top: 0; will-change: transform, opacity; backface-visibility: hidden; }
 .shard { background-size: 100% 100%; visibility: hidden; }
 #glow { opacity: 0; }
+/* Silver glow that swells and fades behind the star: the logo's glow pulse, a 3 s loop. */
 #glow i { position: absolute; inset: 0; border-radius: 50%;
-  background: radial-gradient(closest-side, rgba(120, 205, 240, .26), rgba(90, 180, 225, .09) 42%, rgba(60, 150, 210, .03) 62%, transparent 76%);
-  animation: pulse 4.5s ease-in-out infinite; }
-@keyframes pulse { 0%, 100% { opacity: .65; } 50% { opacity: 1; } }
+  background: radial-gradient(closest-side, rgba(228, 234, 246, .30), rgba(214, 222, 238, .11) 40%, rgba(200, 210, 230, .035) 62%, transparent 76%);
+  animation: pulse 3s ease-in-out infinite; }
+@keyframes pulse { 0%, 100% { opacity: .3; transform: scale(.94); } 50% { opacity: 1; transform: scale(1.03); } }
 .ring { opacity: 0; }
+/* The new logo has no circle, so the resting ring stays hidden. The full ring still flashes out and back as the star moves. */
+#ringCut { display: none; }
 .ring svg { display: block; width: 100%; height: 100%; overflow: visible; }
-.ring path, .ring circle { fill: none; stroke: rgba(165, 212, 232, .42); stroke-width: var(--ring-w, .5); }
+.ring path, .ring circle { fill: none; stroke: rgba(214, 222, 234, .42); stroke-width: var(--ring-w, .5); }
 .ring path { stroke-linecap: round; }
-#flash { opacity: 0; border-radius: 50%; background: radial-gradient(closest-side, #fff, rgba(220, 245, 255, .5) 22%, transparent); }
+#flash { opacity: 0; border-radius: 50%; background: radial-gradient(closest-side, #fff, rgba(236, 240, 248, .5) 22%, transparent); }
 #hit { position: absolute; border-radius: 50%; pointer-events: auto; cursor: pointer; }
 #hit:focus-visible { outline: 1px solid rgba(143, 214, 245, .5); outline-offset: 6px; }
 
