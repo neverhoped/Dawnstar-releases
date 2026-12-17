@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/dawnstar-mark.png" width="120" alt="Dawnstar">
+<img src="assets/silver_star_glow_pulse.gif" width="120" alt="Dawnstar">
 
 # Dawnstar
 
